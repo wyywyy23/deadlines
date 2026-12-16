@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_on": "2026-12-15",
+  "updated_on": "2026-12-16",
   "entries": [
     {
       "id": "ofc-2027",
@@ -2519,7 +2519,8 @@
         "guan-wafer-pzt-wdm-transmitter",
         "song-hypec-hybrid-photonic-chiplets",
         "nie-hyperon-spectral-spatial-interweaver",
-        "zeng-inas-inp-microdisk-laser"
+        "zeng-inas-inp-microdisk-laser",
+        "liu-native-atomic-sin"
       ],
       "target_group": "reach",
       "target_topic": null,
@@ -6616,6 +6617,22 @@
         "quantum"
       ],
       "verified_on": "2026-12-15"
+    },
+    {
+      "id": "liu-native-atomic-sin",
+      "title": "A native atomic-photonic interface in silicon nitride circuits",
+      "journal_id": "nature-communications",
+      "year": 2026,
+      "published_on": "2026-12-10",
+      "url": "https://doi.org/10.1038/s41467-026-80153-z",
+      "source": "https://www.nature.com/articles/s41467-026-80153-z",
+      "topic": "Silicon nitride photogalvanic frequency conversion and rubidium locking of a Kerr microcomb and reference resonator",
+      "topics": [
+        "photonics",
+        "quantum",
+        "system-control"
+      ],
+      "verified_on": "2026-12-16"
     }
   ]
 }
