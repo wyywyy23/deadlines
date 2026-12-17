@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_on": "2026-12-16",
+  "updated_on": "2026-12-17",
   "entries": [
     {
       "id": "ofc-2027",
@@ -1985,7 +1985,8 @@
         "song-flg-nonvolatile-pcm-programming",
         "westhues-post-cmos-waveguide-spad",
         "shang-inverse-designed-photonic-interfaces",
-        "parhizkar-graphene-mid-ir-detector"
+        "parhizkar-graphene-mid-ir-detector",
+        "sin-soi-star-mrm"
       ],
       "target_group": "devices",
       "target_topic": null,
@@ -2232,6 +2233,54 @@
       "eligibility": null
     },
     {
+      "id": "micronano",
+      "title": "Microsystems & Nanoengineering",
+      "short_name": "Microsystems & Nanoengineering",
+      "kind": "journal",
+      "category": "journal",
+      "track": "rolling",
+      "cycle": "Regular submissions",
+      "topics": [
+        "photonics"
+      ],
+      "website": "https://www.nature.com/micronano/",
+      "submission_mode": "rolling",
+      "format": [],
+      "format_source": "https://www.nature.com/micronano/authors-and-referees",
+      "note": "",
+      "fit": "Integrated photonics, hybrid optoelectronics and microfabricated sensors with device or system validation.",
+      "verified_on": "2026-12-17",
+      "paper_ids": [
+        "chai-rubidium-spin"
+      ],
+      "target_group": "devices",
+      "target_topic": null,
+      "journal_id": null,
+      "article_format": {
+        "label": "Original Article",
+        "source": "https://www.nature.com/micronano/aims"
+      },
+      "deadlines": [],
+      "links": [
+        {
+          "label": "Scope",
+          "url": "https://www.nature.com/micronano/aims"
+        },
+        {
+          "label": "Author information",
+          "url": "https://www.nature.com/micronano/authors-and-referees"
+        },
+        {
+          "label": "Submit",
+          "url": "https://www.nature.com/micronano/authors-and-referees/online-submission"
+        }
+      ],
+      "recurrence": null,
+      "event": null,
+      "announced_next": null,
+      "eligibility": null
+    },
+    {
       "id": "nature",
       "title": "Nature",
       "short_name": "Nature",
@@ -2254,7 +2303,8 @@
         "meng-nanomembranes",
         "moille-self-aligned-microcomb",
         "perovskite-active-polaritonic-circuits",
-        "thiel-wafer-scale-iii-v-sin-quantum-platform"
+        "thiel-wafer-scale-iii-v-sin-quantum-platform",
+        "bian-ge-receiver"
       ],
       "target_group": "reach",
       "target_topic": null,
@@ -6633,6 +6683,52 @@
         "system-control"
       ],
       "verified_on": "2026-12-16"
+    },
+    {
+      "id": "bian-ge-receiver",
+      "title": "Mass-manufacturable 448-Gbps-class monolithic germanium photodetectors",
+      "journal_id": "nature",
+      "year": 2026,
+      "published_on": "2026-12-16",
+      "url": "https://doi.org/10.1038/s41586-026-11314-9",
+      "source": "https://www.nature.com/articles/s41586-026-11314-9",
+      "topic": "Monolithic Ge-on-Si photodetector for optical I/O with reception above 448 Gbps using PAM4 and 520 Gbps using PAM6",
+      "topics": [
+        "photonics",
+        "optical-communications"
+      ],
+      "verified_on": "2026-12-17"
+    },
+    {
+      "id": "sin-soi-star-mrm",
+      "title": "High-Uniformity and Ultracompact Auxiliary-Waveguide-Enhanced Monolithic SiN–SOI Star Coupler Architecture for Scalable Multichannel Microring Transmitters",
+      "journal_id": "acs-photonics",
+      "year": 2026,
+      "published_on": "2026-12-12",
+      "url": "https://doi.org/10.1021/acsphotonics.6c02033",
+      "source": "https://pubs.acs.org/doi/10.1021/acsphotonics.6c02033",
+      "topic": "An 8 × 8 SiN star coupler distributes external laser carriers to silicon microring modulators supporting 256 Gbps PAM4 per channel",
+      "topics": [
+        "photonics",
+        "optical-communications"
+      ],
+      "verified_on": "2026-12-17"
+    },
+    {
+      "id": "chai-rubidium-spin",
+      "title": "Reconfigurable chip-scale nanophotonic interface for atomic sensing",
+      "journal_id": "micronano",
+      "year": 2026,
+      "published_on": "2026-12-11",
+      "url": "https://doi.org/10.1038/s41378-026-01438-3",
+      "source": "https://www.nature.com/articles/s41378-026-01438-3",
+      "topic": "Reconfigurable silicon nitride polarization control for rubidium spin preparation and magnetic sensing with an external laser and detector",
+      "topics": [
+        "photonics",
+        "quantum",
+        "system-control"
+      ],
+      "verified_on": "2026-12-17"
     }
   ]
 }
