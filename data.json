@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_on": "2026-12-17",
+  "updated_on": "2026-12-18",
   "entries": [
     {
       "id": "ofc-2027",
@@ -2570,7 +2570,8 @@
         "song-hypec-hybrid-photonic-chiplets",
         "nie-hyperon-spectral-spatial-interweaver",
         "zeng-inas-inp-microdisk-laser",
-        "liu-native-atomic-sin"
+        "liu-native-atomic-sin",
+        "tara-dual-plane-wavefront"
       ],
       "target_group": "reach",
       "target_topic": null,
@@ -6729,6 +6730,21 @@
         "system-control"
       ],
       "verified_on": "2026-12-17"
+    },
+    {
+      "id": "tara-dual-plane-wavefront",
+      "title": "Complex wavefront engineering via a dual-plane architecture",
+      "journal_id": "nature-communications",
+      "year": 2026,
+      "published_on": "2026-12-12",
+      "url": "https://doi.org/10.1038/s41467-026-79949-w",
+      "source": "https://www.nature.com/articles/s41467-026-79949-w",
+      "topic": "A metasurface doublet reduces effective pixel pitch threefold while preserving independent electrical phase control for beam steering and holography",
+      "topics": [
+        "photonics",
+        "system-control"
+      ],
+      "verified_on": "2026-12-18"
     }
   ]
 }
